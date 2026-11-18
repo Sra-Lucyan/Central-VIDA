@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#10251d">
+<meta name="description" content="Central VIDA — informação, monitoramento e preparação familiar.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<title>Central VIDA</title>
+<style>
+:root{color-scheme:dark;--bg:#08110e;--panel:#102019;--panel2:#172b22;--line:#294537;--green:#8bd3a6;--muted:#a8b9ae;--silver:#d9e2dc;--warn:#e7c477}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#183629 0,#08110e 55%);color:var(--silver);font:16px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+header{padding:26px 18px 18px;max-width:980px;margin:auto} .brand{display:flex;align-items:center;gap:13px}.brand img{width:54px;height:54px}.eyebrow{color:var(--green);font-size:.75rem;letter-spacing:.18em;font-weight:800}h1{font-size:1.7rem;line-height:1.1;margin:2px 0}header p{color:var(--muted);margin:12px 0 0}
+main{max-width:980px;margin:auto;padding:0 16px 40px}.status{background:#12251c;border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin-bottom:16px}.status strong{color:var(--green)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.card{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:16px;padding:16px;min-width:0}.card h2{font-size:1.05rem;margin:0 0 8px;color:var(--green)}.card p{margin:0 0 10px;color:var(--muted);font-size:.92rem}.links{display:flex;flex-wrap:wrap;gap:8px}.links a,.action{display:inline-block;color:#e3f3e8;text-decoration:none;background:#203c2d;border:1px solid #3c654b;border-radius:10px;padding:7px 10px;font-size:.83rem}.links a:focus,.action:focus,button:focus,input:focus,textarea:focus{outline:2px solid var(--green);outline-offset:2px}
+section{margin-top:18px}.section-title{font-size:1.15rem;color:var(--silver);margin:0 0 10px}.note, .small{font-size:.84rem;color:var(--muted)}.checklist label{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px solid #294537}.checklist input{accent-color:#8bd3a6;margin-top:5px;transform:scale(1.15)}.progress{height:8px;background:#26382e;border-radius:20px;overflow:hidden;margin:10px 0}.progress span{display:block;height:100%;background:var(--green);width:0;transition:width .2s}textarea,input{width:100%;background:#09140f;border:1px solid var(--line);border-radius:10px;color:var(--silver);padding:11px;font:inherit}textarea{min-height:110px;resize:vertical}button{background:#284b37;color:white;border:1px solid #4d795b;border-radius:10px;padding:9px 13px;font:inherit;margin:8px 6px 0 0;cursor:pointer}.danger{background:#3a2722;border-color:#70483b}.foot{margin-top:20px;border-top:1px solid var(--line);padding-top:14px;color:var(--muted);font-size:.82rem}.tag{font-size:.72rem;color:#10251d;background:var(--green);border-radius:20px;padding:3px 8px;font-weight:800} .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:560px){.two{grid-template-columns:1fr}header{padding-top:20px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="brand"><img src="icon.svg" alt=""><div><div class="eyebrow">PAINEL DE INFORMAÇÃO E PREPARAÇÃO</div><h1>CENTRAL VIDA</h1><div class="small">Sua central. Sua família. Sua preparação.</div></div></div>
+ <p>Informação confiável para observar o mundo com calma, se preparar com inteligência e agir sem pânico.</p>
+</header>
+<main>
+ <div class="status"><strong id="net">Verificando conexão…</strong><div class="small" id="clock"></div><div class="small">Esta versão não monitora sensores nem recebe alertas automáticos. Consulte as fontes abaixo para dados atualizados.</div></div>
+ <div class="grid">
+  <article class="card"><h2>🌎 Terra</h2><p>Terremotos, atividade vulcânica e observação geológica.</p><div class="links"><a href="https://earthquake.usgs.gov/earthquakes/map/" target="_blank" rel="noopener">USGS — mapa</a><a href="https://www.emsc-csem.org/" target="_blank" rel="noopener">EMSC</a><a href="https://volcano.si.edu/" target="_blank" rel="noopener">Vulcões</a></div></article>
+  <article class="card"><h2>☀️ Espaço</h2><p>Sol, tempestades geomagnéticas, missões e astronomia.</p><div class="links"><a href="https://www.swpc.noaa.gov/" target="_blank" rel="noopener">NOAA SWPC</a><a href="https://www.spaceweatherlive.com/" target="_blank" rel="noopener">SpaceWeatherLive</a><a href="https://science.nasa.gov/" target="_blank" rel="noopener">NASA</a></div></article>
+  <article class="card"><h2>🌦️ Clima</h2><p>Previsão, avisos meteorológicos e condições ambientais.</p><div class="links"><a href="https://www.gov.br/inmet/pt-br" target="_blank" rel="noopener">INMET</a><a href="https://www.defesacivil.sp.gov.br/" target="_blank" rel="noopener">Defesa Civil SP</a><a href="https://www.cemaden.gov.br/" target="_blank" rel="noopener">CEMADEN</a></div></article>
+  <article class="card"><h2>📍 Brasil & Vale</h2><p>Priorize alertas oficiais para Pindamonhangaba e região.</p><div class="links"><a href="https://www.defesacivil.sp.gov.br/" target="_blank" rel="noopener">Defesa Civil</a><a href="https://www.gov.br/pt-br/temas/alertas-de-desastres-naturais" target="_blank" rel="noopener">Alertas por SMS</a><a href="https://www.windy.com/" target="_blank" rel="noopener">Windy</a></div><p class="small">Para receber alertas por SMS, envie seu CEP para 40199 (serviço gratuito, onde disponível).</p></article>
+  <article class="card"><h2>🌐 Mundo</h2><p>Acompanhe notícias e comunicados; diferencie fatos confirmados de relatos.</p><div class="links"><a href="https://www.reuters.com/world/" target="_blank" rel="noopener">Reuters</a><a href="https://news.un.org/" target="_blank" rel="noopener">ONU</a><a href="https://www.gov.br/mre/pt-br" target="_blank" rel="noopener">Itamaraty</a></div></article>
+  <article class="card"><h2>🩺 Saúde & primeiros socorros</h2><p>Use materiais oficiais e procure atendimento em emergências.</p><div class="links"><a href="https://www.gov.br/saude/pt-br" target="_blank" rel="noopener">Ministério da Saúde</a><a href="https://www.redcross.org/" target="_blank" rel="noopener">Cruz Vermelha</a></div><p class="small">Emergência: SAMU 192 · Bombeiros 193 · Defesa Civil 199.</p></article>
+ </div>
+ <section class="card">
+  <h2>🧭 Preparação familiar</h2><p>Checklist básico — marque o que já está organizado. O progresso fica salvo neste aparelho.</p>
+  <div class="progress"><span id="bar"></span></div><div class="small" id="count">0 de 10 concluídos</div>
+  <div class="checklist" id="checks">
+   <label><input type="checkbox" data-k="agua"> Água potável armazenada e recipientes limpos</label>
+   <label><input type="checkbox" data-k="comida"> Alimentos não perecíveis e abridor manual</label>
+   <label><input type="checkbox" data-k="remedios"> Medicamentos de uso habitual e receitas</label>
+   <label><input type="checkbox" data-k="luz"> Lanternas e pilhas carregadas</label>
+   <label><input type="checkbox" data-k="radio"> Rádio portátil ou meio alternativo de informação</label>
+   <label><input type="checkbox" data-k="power"> Celulares e power bank carregados</label>
+   <label><input type="checkbox" data-k="docs"> Cópias de documentos protegidas</label>
+   <label><input type="checkbox" data-k="contatos"> Contatos de emergência anotados em papel</label>
+   <label><input type="checkbox" data-k="rota"> Ponto de encontro e rotas combinados</label>
+   <label><input type="checkbox" data-k="pet"> Necessidades de crianças, idosos e animais consideradas</label>
+  </div><button class="danger" id="reset">Zerar checklist</button>
+ </section>
+ <section class="two">
+  <div class="card"><h2>💧 Referência de água</h2><p>Planejamento inicial para beber e preparo de alimentos: cerca de 4 litros por pessoa por dia. Não inclui higiene, limpeza ou animais.</p><div class="small">Exemplo para 4 pessoas: 16 L/dia · 480 L para 30 dias. Ajuste conforme orientação local, clima e necessidades da família.</div></div>
+  <div class="card"><h2>⚠️ Segurança</h2><p>Não use churrasqueira, fogareiro ou gerador dentro de casa. Não toque em fios caídos. Siga a Defesa Civil e os serviços de emergência.</p><p class="small">A escala oficial NOAA de tempestades geomagnéticas vai de G1 a G5. “G6”, “G7” e “G10” não são categorias oficiais.</p></div>
+ </section>
+ <section class="card"><h2>🗒️ Documentos & notas</h2><p>Registre contatos, listas e informações úteis. As notas ficam apenas neste navegador/aparelho.</p><textarea id="notes" placeholder="Ex.: contatos da família, ponto de encontro, itens que faltam..."></textarea><button id="save">Salvar notas</button><span class="small" id="saved" aria-live="polite"></span></section>
+ <div class="foot">CENTRAL VIDA · Versão inicial offline. Links externos precisam de internet. Horário mostrado é o do aparelho. Conteúdo informativo; em risco imediato, siga as autoridades locais.</div>
+</main>
+<script>
+const $=s=>document.querySelector(s);
+function tick(){const d=new Date();$('#clock').textContent='Horário do aparelho: '+d.toLocaleString('pt-BR');}
+tick();setInterval(tick,1000);
+function net(){ $('#net').textContent=navigator.onLine?'● Conectado à internet':'● Sem conexão — modo offline'; }
+addEventListener('online',net);addEventListener('offline',net);net();
+const boxes=[...document.querySelectorAll('[data-k]')];
+function update(){let n=boxes.filter(b=>b.checked).length;$('#bar').style.width=(n/boxes.length*100)+'%';$('#count').textContent=`${n} de ${boxes.length} concluídos`;localStorage.setItem('vida_checks',JSON.stringify(boxes.filter(b=>b.checked).map(b=>b.dataset.k)));}
+try{const saved=JSON.parse(localStorage.getItem('vida_checks')||'[]');boxes.forEach(b=>b.checked=saved.includes(b.dataset.k));}catch(e){}
+boxes.forEach(b=>b.addEventListener('change',update));update();
+$('#reset').addEventListener('click',()=>{if(confirm('Zerar todos os itens do checklist?')){boxes.forEach(b=>b.checked=false);update();}});
+$('#notes').value=localStorage.getItem('vida_notes')||'';
+$('#save').addEventListener('click',()=>{localStorage.setItem('vida_notes',$('#notes').value);$('#saved').textContent=' · Salvo neste aparelho.';});
+</script>
+<script>
+if('serviceWorker' in navigator && location.protocol!=='file:'){navigator.serviceWorker.register('./sw.js').catch(()=>{});}
+</script>
+</body></html>

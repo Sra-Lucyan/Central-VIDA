@@ -1,0 +1,19 @@
+{
+  "name": "Central VIDA",
+  "short_name": "VIDA",
+  "description": "Painel de informação e preparação familiar",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#08110e",
+  "theme_color": "#10251d",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
