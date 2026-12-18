@@ -1,1 +1,1 @@
-# Central-VIDA
+sismos.html
